@@ -1,0 +1,1 @@
+parallel -a 3864459118-download.txt -j 150 "wget --header='Authorization: Bearer YOUR_TOKEN_HERE' {}"

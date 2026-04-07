@@ -1,0 +1,46 @@
+FRD for Lake Maracaibo (ISS data 2017-2023): 1091.92 flashes/km²/year; TRMM reference: 232.52 flashes/km²/year
+FRD for Cáceres (ISS data 2017-2023): 1094.60 flashes/km²/year; TRMM reference: 172.29 flashes/km²/year
+FRD for El Tarra (ISS data 2017-2023): 1093.34 flashes/km²/year; TRMM reference: 138.61 flashes/km²/year
+FRD for Norcasia (ISS data 2017-2023): 1090.34 flashes/km²/year; TRMM reference: 124.26 flashes/km²/year
+FRD for Majagual (ISS data 2017-2023): 1094.64 flashes/km²/year; TRMM reference: 114.19 flashes/km²/year
+FRD for Turbo (ISS data 2017-2023): 1095.15 flashes/km²/year; TRMM reference: 105.28 flashes/km²/year
+FRD for Barrancas (ISS data 2017-2023): 1090.67 flashes/km²/year; TRMM reference: 95.38 flashes/km²/year
+FRD for Chimoré (ISS data 2017-2023): 749.88 flashes/km²/year; TRMM reference: 87.96 flashes/km²/year
+FRD for El Corozo (ISS data 2017-2023): 1090.63 flashes/km²/year; TRMM reference: 86.01 flashes/km²/year
+FRD for Santa Rosa (ISS data 2017-2023): 1091.91 flashes/km²/year; TRMM reference: 77.02 flashes/km²/year
+FRD for Kabare (ISS data 2017-2023): 1076.01 flashes/km²/year; TRMM reference: 205.31 flashes/km²/year
+FRD for Kampene (ISS data 2017-2023): 1057.10 flashes/km²/year; TRMM reference: 176.71 flashes/km²/year
+FRD for Sake (ISS data 2017-2023): 1092.39 flashes/km²/year; TRMM reference: 143.21 flashes/km²/year
+FRD for Nguti (ISS data 2017-2023): 1074.14 flashes/km²/year; TRMM reference: 129.58 flashes/km²/year
+FRD for Butembo (ISS data 2017-2023): 1114.06 flashes/km²/year; TRMM reference: 129.5 flashes/km²/year
+FRD for Boende (ISS data 2017-2023): 1084.53 flashes/km²/year; TRMM reference: 127.52 flashes/km²/year
+FRD for Kindu (ISS data 2017-2023): 1062.89 flashes/km²/year; TRMM reference: 117.19 flashes/km²/year
+FRD for Baissa (ISS data 2017-2023): 1083.88 flashes/km²/year; TRMM reference: 116.78 flashes/km²/year
+FRD for Kisangani (ISS data 2017-2023): 1105.70 flashes/km²/year; TRMM reference: 112.17 flashes/km²/year
+FRD for Daggar (ISS data 2017-2023): 757.02 flashes/km²/year; TRMM reference: 143.11 flashes/km²/year
+FRD for Rājauri (ISS data 2017-2023): 782.14 flashes/km²/year; TRMM reference: 121.41 flashes/km²/year
+FRD for Doāba (ISS data 2017-2023): 761.35 flashes/km²/year; TRMM reference: 118.81 flashes/km²/year
+FRD for Al Ḩadīyah (ISS data 2017-2023): 1241.80 flashes/km²/year; TRMM reference: 108.03 flashes/km²/year
+FRD for Murree (ISS data 2017-2023): 767.54 flashes/km²/year; TRMM reference: 104.59 flashes/km²/year
+FRD for Cherrapunji (ISS data 2017-2023): 821.81 flashes/km²/year; TRMM reference: 101.79 flashes/km²/year
+FRD for Paka (ISS data 2017-2023): 874.55 flashes/km²/year; TRMM reference: 97.02 flashes/km²/year
+FRD for Kota Tinggi (ISS data 2017-2023): 851.63 flashes/km²/year; TRMM reference: 95.92 flashes/km²/year
+FRD for Tenggulun (ISS data 2017-2023): 846.01 flashes/km²/year; TRMM reference: 94.64 flashes/km²/year
+FRD for Kuala Lumpur (ISS data 2017-2023): 855.55 flashes/km²/year; TRMM reference: 93.96 flashes/km²/year
+FRD for Patulul (ISS data 2017-2023): 955.85 flashes/km²/year; TRMM reference: 116.76 flashes/km²/year
+FRD for Catarina (ISS data 2017-2023): 940.81 flashes/km²/year; TRMM reference: 103.23 flashes/km²/year
+FRD for San Luis (ISS data 2017-2023): 955.46 flashes/km²/year; TRMM reference: 100.63 flashes/km²/year
+FRD for Chambellan (ISS data 2017-2023): 1039.06 flashes/km²/year; TRMM reference: 100.24 flashes/km²/year
+FRD for San Jerónimo (ISS data 2017-2023): 1012.39 flashes/km²/year; TRMM reference: 99.39 flashes/km²/year
+FRD for Rodas (ISS data 2017-2023): 977.88 flashes/km²/year; TRMM reference: 98.22 flashes/km²/year
+FRD for Venezuela (ISS data 2017-2023): 993.39 flashes/km²/year; TRMM reference: 98.06 flashes/km²/year
+FRD for Mañalich (ISS data 2017-2023): 964.86 flashes/km²/year; TRMM reference: 95.32 flashes/km²/year
+FRD for Rosamorada (ISS data 2017-2023): 780.49 flashes/km²/year; TRMM reference: 86.96 flashes/km²/year
+FRD for Balaclava (ISS data 2017-2023): 1031.00 flashes/km²/year; TRMM reference: 85.78 flashes/km²/year
+FRD for Derby (ISS data 2017-2023): 643.32 flashes/km²/year; TRMM reference: 92.15 flashes/km²/year
+FRD for Kununurra (ISS data 2017-2023): 644.78 flashes/km²/year; TRMM reference: 86.75 flashes/km²/year
+FRD for Ambunti (ISS data 2017-2023): 643.21 flashes/km²/year; TRMM reference: 59.69 flashes/km²/year
+FRD for McMinns Lagoon (ISS data 2017-2023): 644.64 flashes/km²/year; TRMM reference: 57.13 flashes/km²/year
+FRD for Darwin (ISS data 2017-2023): 646.63 flashes/km²/year; TRMM reference: 55.57 flashes/km²/year
+FRD for Mount Isa (ISS data 2017-2023): 545.76 flashes/km²/year; TRMM reference: 51.35 flashes/km²/year
+FRD for Halls Creek (ISS data 2017-2023): 621.70 flashes/km²/year; TRMM reference: 51.22 flashes/km²/year
